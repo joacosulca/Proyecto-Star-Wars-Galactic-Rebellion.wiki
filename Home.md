@@ -1,4 +1,4 @@
-# #Propuesta de Tema - Star Wars: Galactic Rebellion
+# Propuesta de Tema - Star Wars: Galactic Rebellion
 
 
 ## 1. Introducción
