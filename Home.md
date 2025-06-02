@@ -1,16 +1,16 @@
-#Propuesta de Tema - Star Wars: Galactic Rebellion
+# #Propuesta de Tema - Star Wars: Galactic Rebellion
 
 
-##1. Introducción
+## 1. Introducción
 
-###1.1 Objetivo
+### 1.1 Objetivo
 
 El objetivo de trabajo es desarrollar un videojuego en red en 2D para PC, el juego estará inspirado en varios juegos clásicos, Galaga, Space Invaders y 1942, pero con la temática del universo de Star Wars. Tendrá un multijugador similar al juego TETR.IO, consta de dos jugadores en una pantalla dividida el cual cada jugador deberá derrotar a las naves enemigas para sobrevivir. Ganará aquel jugador que sobreviva hasta el final u obtenga mayor cantidad de puntos al finalizar el tiempo. El juego será programado en Java version 12 e integrará el framework LibGdx en su versión 1.13.1
 
 
 Figura 1. Imagenes de ilustración a las inspiraciones (1era juego tipico de galaga, 2do “TETR.IO” para explicar la mecanica de pantalla dividida)
 
-###1.2 Alcance y explicaciones generales
+### 1.2 Alcance y explicaciones generales
 
 El alcance del proyecto “Star Wars: Galactic Rebellion” involucra: 
 Tecnologías a Utilizar: 
