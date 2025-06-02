@@ -12,13 +12,13 @@ Figura 1. Imagenes de ilustración a las inspiraciones (1era juego tipico de gal
 
 ### 1.2 Alcance y explicaciones generales
 
-El alcance del proyecto “Star Wars: Galactic Rebellion” involucra: 
+El alcance del proyecto “**Star Wars: Galactic Rebellion**” involucra 
 Tecnologías a Utilizar: 
-- Lenguaje de programación: Java 12
-- Framework gráfico: LibGDX 1.13.1
-- Plataforma de ejecución: PC (Windows/Linux/Mac)
-- Red: Multijugador en línea para 2 jugadores (estilo TETR.IO)
-- Género: Shooter arcade espacial (inspirado en Galaga, Space Invaders y 1942)
+- **Lenguaje de programación**: Java 12
+- **Framework gráfico**: LibGDX 1.13.1
+- **Plataforma de ejecución**: PC (Windows/Linux/Mac)
+- **Red**: Multijugador en línea para 2 jugadores (estilo TETR.IO)
+- **Género**: Shooter arcade espacial (inspirado en Galaga, Space Invaders y 1942)
 
 
 Alcance Deseable
