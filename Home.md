@@ -13,7 +13,7 @@ Figura 1. Imagenes de ilustración a las inspiraciones (1era juego tipico de gal
 ### 1.2 Alcance y explicaciones generales
 
 El alcance del proyecto “**Star Wars: Galactic Rebellion**” involucra 
-*Tecnologías a Utilizar: 
+* Tecnologías a Utilizar: 
 - **Lenguaje de programación**: Java 12
 - **Framework gráfico**: LibGDX 1.13.1
 - **Plataforma de ejecución**: PC (Windows/Linux/Mac)
