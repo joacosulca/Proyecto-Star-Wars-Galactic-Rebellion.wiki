@@ -127,19 +127,23 @@ El nombre del juego es **"Star Wars: Galactic Rebellion"**. Este está desarroll
 - Naves imperiales: 
 
 **Caza TIE básica**: Esta nave solo se moverá de la derecha e izquierda para abajo así hasta llegar a la nave del jugador y destruirlo.
+
 ![image](https://github.com/user-attachments/assets/47a7c1dd-8acb-4977-a7bf-3399e27d18d9)
 
-
 **Caza TIE con cañones**: Variante del caza TIE que tendrá cañones con los que podrá disparar hacia el jugador de manera vertical.
+
 ![image](https://github.com/user-attachments/assets/2cf2130e-34fc-4d45-8392-16b738bceb74)
 
 **Caza TIE kamikaze**: Otra variante del caza TIE que irán en conjunto a la última dirección del jugador suicidándose.
+
 ![image](https://github.com/user-attachments/assets/217665e6-c1e7-4fe3-860b-049b75c2b273)
 
 **Estrella de la muerte**: Una nave/planeta de tamaño gigantesco que disparará un rayo destructor.
+
 ![image](https://github.com/user-attachments/assets/80ebebb0-11b1-479d-8cc5-547d80ce8c4c)
 
 **Destructor estelar**: Una nave muy grande que tiene varios cañones láser.
+
 ![image](https://github.com/user-attachments/assets/4c98421b-c759-4abb-885a-34610796ba31)
 
 
@@ -157,7 +161,8 @@ Videos de referencia:
 Las mecánicas serían similares a las de Space Invader 
 https://www.youtube.com/watch?v=MU4psw3ccUI (3:54 minutos)
 El multijugador (pantalla dividida) similar al de TETR.IO
-https://www.youtube.com/watch?v=a-VjN5fPKA8 (Minuto 2:10 en adelante) ```
+https://www.youtube.com/watch?v=a-VjN5fPKA8 (Minuto 2:10 en adelante)
+```
 
 ## 4. Aportes 
 
