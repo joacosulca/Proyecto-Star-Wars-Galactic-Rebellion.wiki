@@ -13,7 +13,8 @@ Figura 1. Imagenes de ilustración a las inspiraciones (1era juego tipico de gal
 ### 1.2 Alcance y explicaciones generales
 
 El alcance del proyecto “**Star Wars: Galactic Rebellion**” involucra 
-* Tecnologías a Utilizar: 
+
+Tecnologías a Utilizar: 
 - **Lenguaje de programación**: Java 12
 - **Framework gráfico**: LibGDX 1.13.1
 - **Plataforma de ejecución**: PC (Windows/Linux/Mac)
@@ -33,80 +34,62 @@ Modos de juego
   - Tiempo Limitado: Gana el último en perder o el jugador con mayor puntaje al finalizar el contador.
 
 
-
 Jugabilidad y elementos del juego
-Varios tipos de enemigos (naves TIE, Destructores Estelares y Estrella de la muerte y muchos más).
-
-
-Oleadas crecientes de dificultad y jefes especiales.
-
-
-Power-ups temporales: disparos múltiples, escudos, velocidad, granadas, etc.
-
-
-Selección de naves personalizables para los jugadores.(Halcón Milenario, Caza Mandaloriano, X-Wing, etc). Con distintos tipos de ataques especiales
-
-
-Mecánica de puntuación en tiempo real y tabla de rankings online.
-
-
-Cada jugador puede ingresar su nombre.
-
-Sistema de mejora de estadísticas, como una tienda con la que se usará las recompensas/monedas por partida.
-
-Salas/lobbys online para organizar la partida.
-
-Sección para crear tu propia nave. 
-
-Recompensas por partida como monedas, en el que se dará más por salir victorioso en el multijugador y por el número de oleadas alcanzadas.
+- Varios tipos de enemigos (naves TIE, Destructores Estelares y Estrella de la muerte y muchos más).
+- Oleadas crecientes de dificultad y jefes especiales.
+- Power-ups temporales: disparos múltiples, escudos, velocidad, granadas, etc.
+- Selección de naves personalizables para los jugadores.(Halcón Milenario, Caza Mandaloriano, X-Wing, etc). Con distintos tipos de ataques especiales.
+- Mecánica de puntuación en tiempo real y tabla de rankings online.
+- Cada jugador puede ingresar su nombre.
+- Sistema de mejora de estadísticas, como una tienda con la que se usará las recompensas/monedas por partida.
+- Salas/lobbys online para organizar la partida.
+- Sección para crear tu propia nave. 
+- Recompensas por partida como monedas, en el que se dará más por salir victorioso en el multijugador y por el número de oleadas alcanzadas.
 
 
 Visuales y Audio
-Estética inmersiva retro con elementos de Star Wars.
+- Estética inmersiva retro con elementos de Star Wars.
+- Efectos especiales de disparos y explosiones.
+- Música de fondo y sonidos inspirados en el universo temático.
 
-
-Efectos especiales de disparos y explosiones.
-
-
-Música de fondo y sonidos inspirados en el universo temático.
 
 Alcance Mínimo
 En caso de no poder alcanzar el alcance deseable, como mínimo se implementara:
-Modo un jugador con oleadas de enemigos.
-Modo multijugador en línea (2 jugadores en simultáneo en pantalla dividida).
-Modo Multijugador
-Último en pie: El último jugador en seguir vivo gana
-Varios tipos de enemigos (naves TIE, Destructores Estelares y Estrella de la muerte).
-Oleadas crecientes de dificultad y jefes especiales.
-Power-ups temporales: disparos múltiples, escudos, granadas, etc.
-Mecánica de puntuación en tiempo real y tabla de rankings online.
-Cada jugador puede ingresar su nombre.
-Estética retro con elementos de Star Wars.
+- Modo un jugador con oleadas de enemigos.
+- Modo multijugador en línea (2 jugadores en simultáneo en pantalla dividida).
+- Modo Multijugador
+  1. Último en pie: El último jugador en seguir vivo gana
+- Varios tipos de enemigos (naves TIE, Destructores Estelares y Estrella de la muerte).
+- Oleadas crecientes de dificultad y jefes especiales.
+- Power-ups temporales: disparos múltiples, escudos, granadas, etc.
+- Mecánica de puntuación en tiempo real y tabla de rankings online.
+- Cada jugador puede ingresar su nombre.
+- Estética retro con elementos de Star Wars.
 
 
-Temas a investigar
-
+### 2. Temas a investigar
 
 Música y Efectos Sonoros
-Bancos de Sonido: Identificar recursos donde se puedan obtener música y efectos sonoros libres de derechos o con las licencias adecuadas.
-Integración de Sonido en LibGdx: Investigar cómo incorporar y manejar música y efectos sonoros dentro del juego usando LibGdx.	
+- Bancos de Sonido: Identificar recursos donde se puedan obtener música y efectos sonoros libres de derechos o con las licencias adecuadas.
+- Integración de Sonido en LibGdx: Investigar cómo incorporar y manejar música y efectos sonoros dentro del juego usando LibGdx.	
 
 
 Gestión del Proyecto
-Control de versiones: Aprender a usar sistemas de control de versiones como Git para gestionar el código fuente del proyecto.
-Temática
-Historia: Una investigación en profundidad del universo cinematográfico y de entretenimiento de Star Wars, para lograr una fuerte implementación en el juego.
+- Control de versiones: Aprender a usar sistemas de control de versiones como Git para gestionar el código fuente del proyecto.
 
-Descripción de la propuesta
+Temática
+- Historia: Una investigación en profundidad del universo cinematográfico y de entretenimiento de Star Wars, para lograr una fuerte implementación en el juego.
+
+### 3. Descripción de la propuesta
 Concepto y Trama del Juego
 El nombre del juego es "Star Wars: Galactic Rebellion". Este está desarrollado dentro del universo de Star Wars en el que tomaremos el mando de los rebeldes en distintas naves para luchar contra el imperio para detener su dictamen y traer la paz. Sobre la jugabilidad, nos abarcaremos en intensas batallas de naves sobre distintos escenarios que presentaran varios enemigos de muchos tipos teniendo desde los básicos hasta jefes imponentes con sus propias maneras de atacarnos que harán todo lo posible para destruirnos.
 
 Figura 2. Portada del juego
 
 Vista y Aspecto Gráfico
-"Star Wars: Galactic Rebellion" se presentará con una vista desde arriba, similar a la utilizada en los juegos tipo galaga, space invaders, etc. Los jugadores podrán ver el entorno desde lo alto, lo que les permitirá tener una visión completa y clara del área circundante. Los gráficos serán en 2D, con un estilo pixel art detallado y colorido que enfatiza el entorno futurista y galáctico. Este estilo gráfico no solo crea una atmósfera inmersiva, envolvente, y atractiva, sino que también facilita la navegación y la interacción con los elementos del juego.
+"**Star Wars: Galactic Rebellion**" se presentará con una vista desde arriba, similar a la utilizada en los juegos tipo galaga, space invaders, etc. Los jugadores podrán ver el entorno desde lo alto, lo que les permitirá tener una visión completa y clara del área circundante. Los gráficos serán en 2D, con un estilo pixel art detallado y colorido que enfatiza el entorno futurista y galáctico. Este estilo gráfico no solo crea una atmósfera inmersiva, envolvente, y atractiva, sino que también facilita la navegación y la interacción con los elementos del juego.
 
-Figura 3. Aspecto gráfico del juego (concepto)
+**Figura 3**. Aspecto gráfico del juego (concepto)
 
 Controles del Juego
 Movimiento: Las teclas de flechas (↑, ↓, ←, →) o las teclas W, A, S, D para mover al personaje en las cuatro direcciones.
