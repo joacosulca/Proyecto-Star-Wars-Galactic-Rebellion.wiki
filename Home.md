@@ -7,7 +7,7 @@
 
 El objetivo de trabajo es desarrollar un videojuego en red en 2D para PC, el juego estará inspirado en varios juegos clásicos, Galaga, Space Invaders y 1942, pero con la temática del universo de Star Wars. Tendrá un multijugador similar al juego TETR.IO, consta de dos jugadores en una pantalla dividida el cual cada jugador deberá derrotar a las naves enemigas para sobrevivir. Ganará aquel jugador que sobreviva hasta el final u obtenga mayor cantidad de puntos al finalizar el tiempo. El juego será programado en Java version 12 e integrará el framework LibGdx en su versión 1.13.1
 
-
+![1](https://github.com/user-attachments/assets/a070273a-7bff-45c8-ad32-7727f869d6e2)
 Figura 1. Imagenes de ilustración a las inspiraciones (1era juego tipico de galaga, 2do “TETR.IO” para explicar la mecanica de pantalla dividida)
 
 ### 1.2 Alcance y explicaciones generales
