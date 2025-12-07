@@ -56,14 +56,13 @@ La versión ideal del proyecto busca ofrecer una experiencia de juego completa, 
 ### Alcance Mínimo
 En caso de no poder alcanzar el alcance deseable, como mínimo se implementara:
 - Modo un jugador con oleadas de enemigos.
-- Modo multijugador en línea (2 jugadores en simultáneo en pantalla dividida).
+- Modo multijugador en línea (2 jugadores en simultáneo).
 - Modo Multijugador
   1. Último en pie: El último jugador en seguir vivo gana
 - Varios tipos de enemigos (naves TIE, Destructores Estelares y Estrella de la muerte).
 - Oleadas crecientes de dificultad y jefes especiales.
-- Power-ups temporales: disparos múltiples, escudos, granadas, etc.
-- Mecánica de puntuación en tiempo real y tabla de rankings online.
-- Cada jugador puede ingresar su nombre.
+- Power-ups temporales: disparos múltiples, velocidad, granadas y vida.
+- Mecánica de puntuación en tiempo real.
 - Estética retro con elementos de Star Wars.
 
 
